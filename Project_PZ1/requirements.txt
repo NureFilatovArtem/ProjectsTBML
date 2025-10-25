@@ -1,0 +1,18 @@
+# Requirements for Mini-Blockchain Project
+# All dependencies are part of Python standard library
+
+# Core Python libraries used:
+# - hashlib (for SHA256 hashing)
+# - datetime (for timestamps)
+# - json (for data serialization)
+# - time (for performance measurement)
+
+# No external packages required!
+# This project uses only Python 3.10+ standard library
+
+# To run the project:
+# 1. Ensure Python 3.10+ is installed
+# 2. Navigate to project directory
+# 3. Run: python test_simple.py (for quick test)
+# 4. Run: python demo_en.py (for full demonstration)
+# 5. Run: python main.py (for Ukrainian demonstration)
